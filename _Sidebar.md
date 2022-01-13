@@ -1,0 +1,5 @@
+- Accueil
+- Etapes du codage
+  - import des données 
+  - calcul d'ombre
+- Résultats
