@@ -1,5 +1,5 @@
 - [Accueil](https://github.com/AthanaseB/Projet-VegetaLyon/wiki)
-- Etapes du codage
+- [Etapes du codage](https://github.com/AthanaseB/Projet-VegetaLyon/wiki/Etapes-du-codage)
   - import des données 
   - calcul d'ombre
 - Résultats
