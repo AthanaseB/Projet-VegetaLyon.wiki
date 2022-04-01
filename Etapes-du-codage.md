@@ -1,1 +1,1 @@
-Nous avons créer plusieurs programmes Python au cours de notre projet afin de répondre à la problématique 
+Nous avons créer plusieurs programmes Python au cours de notre projet afin de répondre à la problématique. Il nous fallait tout d'abord rechercher des données correspondant 
