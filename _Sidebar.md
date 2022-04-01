@@ -1,6 +1,6 @@
 - [Accueil](https://github.com/AthanaseB/Projet-VegetaLyon/wiki)
 - [Etapes du codage](https://github.com/AthanaseB/Projet-VegetaLyon/wiki/Etapes-du-codage)
-  - import des données 
-  - calcul d'ombre
+  - [import des données](https://github.com/AthanaseB/Projet-VegetaLyon/wiki/Import-des-donn%C3%A9es) 
+  - [calcul d'ombre](https://github.com/AthanaseB/Projet-VegetaLyon/wiki/Calcul-d'ombre)
   - traitement de données et génération du parcours
 - Résultats
