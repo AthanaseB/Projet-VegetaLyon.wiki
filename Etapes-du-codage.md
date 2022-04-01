@@ -1,1 +1,4 @@
-Nous avons créer plusieurs programmes Python au cours de notre projet afin de répondre à la problématique. Il nous fallait tout d'abord rechercher des données correspondant 
+Nous avons créer plusieurs programmes Python au cours de notre projet afin de répondre à la problématique. Il y a plusieurs étapes dans la création de parcours fraicheurs qui doivent êtres traitées
+- Import de données : recherche de données sur la végétation et les bâtiments présents dans la zone d'étude ainsi que la distinction des trottoirs et autres routes pour piétons
+- Calcul d'ombre : calcul de l'ombre des bâtiments et des arbres en fonction de l'heure et détermination de la zone couverte par ces ombres
+- traitement de données et génération du parcours : création de différents parcours et détermination de critères de choix
